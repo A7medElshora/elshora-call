@@ -7,6 +7,7 @@ System Overview:
 - Web dashboard instantly displays customer information in real-time without page refresh.
 - Backend must be always-on and cloud deployed.
 
+
 Backend Requirements:
 1. REST API Endpoints:
    - POST /api/logCall
